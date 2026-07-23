@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Pulse | Student Satisfaction Dashboard</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        
+        <!-- Header -->
+        <header class="main-header">
+            <div class="logo-area">
+                <div class="pulse-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                <div class="logo-text">
+                    <h1>Campus Pulse</h1>
+                    <span class="tagline">Student Satisfaction Analytics</span>
+                </div>
+            </div>
+            
+            <!-- Navigation Tabs -->
+            <div class="header-tabs">
+                <button id="tab-analytics" class="tab-btn active">
+                    <i class="fa-solid fa-chart-line"></i> Analytics Dashboard
+                </button>
+                <button id="tab-student" class="tab-btn">
+                    <i class="fa-solid fa-pen-to-square"></i> Student Portal
+                </button>
+            </div>
+            
+            <div class="header-right">
+                <div id="live-time" class="time-badge">
+                    <i class="fa-regular fa-clock"></i> <span id="current-time">Loading time...</span>
+                </div>
+                <div class="avatar">
+                    <i class="fa-solid fa-user-graduate"></i>
+                </div>
+            </div>
+        </header>
+        
+        <!-- ================= ANALYTICS PORTAL VIEW ================= -->
+        <div id="analytics-portal" class="portal-view">
+            <!-- Controls & Filters Bar -->
+            <section class="filters-section glass-card">
+                <div class="filters-title">
+                    <i class="fa-solid fa-sliders"></i>
+                    <span>Filter Dashboard</span>
+                </div>
+                <div class="filters-grid">
+                    <div class="filter-group">
+                        <label for="filter-facility"><i class="fa-solid fa-building"></i> Facility</label>
+                        <select id="filter-facility">
+                            <option value="">All Facilities</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="filter-major"><i class="fa-solid fa-book-open"></i> Major</label>
+                        <select id="filter-major">
+                            <option value="">All Majors</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="filter-year"><i class="fa-solid fa-calendar-days"></i> Academic Year</label>
+                        <select id="filter-year">
+                            <option value="">All Years</option>
+                        </select>
+                    </div>
+                    
+                    <button id="btn-reset" class="btn-primary">
+                        <i class="fa-solid fa-rotate-left"></i> Reset
+                    </button>
+                </div>
+            </section>
+            
+            <!-- KPI Row -->
+            <section class="kpi-section">
+                <!-- Card 1 -->
+                <div class="kpi-card glass-card">
+                    <div class="kpi-icon score"><i class="fa-solid fa-star"></i></div>
+                    <div class="kpi-info">
+                        <h3>Overall Satisfaction</h3>
+                        <div class="kpi-value-container">
+                            <span id="kpi-overall-score" class="kpi-value">0.0</span>
+                            <span class="kpi-scale">/5.0</span>
+                        </div>
+                        <div id="kpi-stars" class="stars-row"></div>
+                    </div>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="kpi-card glass-card">
+                    <div class="kpi-icon responses"><i class="fa-solid fa-users"></i></div>
+                    <div class="kpi-info">
+                        <h3>Total Responses</h3>
+                        <span id="kpi-total-responses" class="kpi-value">0</span>
+                        <span class="kpi-trend positive"><i class="fa-solid fa-circle-check"></i> Verified Data</span>
+                    </div>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="kpi-card glass-card">
+                    <div class="kpi-icon highest"><i class="fa-solid fa-award"></i></div>
+                    <div class="kpi-info">
+                        <h3>Top Facility</h3>
+                        <span id="kpi-highest-facility" class="kpi-value-text">Loading...</span>
+                        <span id="kpi-highest-score" class="kpi-sub-value">0.0★</span>
+                    </div>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="kpi-card glass-card">
+                    <div class="kpi-icon lowest"><i class="fa-solid fa-circle-exclamation"></i></div>
+                    <div class="kpi-info">
+                        <h3>Lowest Facility</h3>
+                        <span id="kpi-lowest-facility" class="kpi-value-text">Loading...</span>
+                        <span id="kpi-lowest-score" class="kpi-sub-value">0.0★</span>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Charts Layout -->
+            <section class="charts-section">
+                <!-- Chart Card 1 -->
+                <div class="chart-card glass-card">
+                    <div class="chart-header">
+                        <h2><i class="fa-solid fa-chart-bar"></i> Avg Satisfaction by Facility</h2>
+                        <span class="chart-info-icon" title="Average scores for each campus facility"><i class="fa-solid fa-circle-info"></i></span>
+                    </div>
+                    <div class="chart-body">
+                        <canvas id="chart-facilities"></canvas>
+                    </div>
+                </div>
+                
+                <!-- Chart Card 2 -->
+                <div class="chart-card glass-card">
+                    <div class="chart-header">
+                        <h2><i class="fa-solid fa-chart-pie"></i> Sentiment Distribution</h2>
+                        <span class="chart-info-icon" title="Breakdown of responses grouped into High (4-5), Medium (3), and Low (1-2) scores"><i class="fa-solid fa-circle-info"></i></span>
+                    </div>
+                    <div class="chart-body doughnut-container">
+                        <canvas id="chart-sentiment"></canvas>
+                    </div>
+                </div>
+                
+                <!-- Chart Card 3 -->
+                <div class="chart-card glass-card">
+                    <div class="chart-header">
+                        <h2><i class="fa-solid fa-chart-line"></i> Satisfaction Trend</h2>
+                        <span class="chart-info-icon" title="Monthly average score trend over the past year"><i class="fa-solid fa-circle-info"></i></span>
+                    </div>
+                    <div class="chart-body">
+                        <canvas id="chart-trend"></canvas>
+                    </div>
+                </div>
+                
+                <!-- Chart Card 4 -->
+                <div class="chart-card glass-card">
+                    <div class="chart-header">
+                        <h2><i class="fa-solid fa-chart-simple"></i> Comparison by Major</h2>
+                        <span class="chart-info-icon" title="Average satisfaction score across academic majors"><i class="fa-solid fa-circle-info"></i></span>
+                    </div>
+                    <div class="chart-body">
+                        <canvas id="chart-majors"></canvas>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Data Table Section -->
+            <section class="table-section glass-card">
+                <div class="table-header">
+                    <h2><i class="fa-solid fa-database"></i> Recent Survey Responses</h2>
+                    
+                    <div class="table-actions">
+                        <div class="search-box">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" id="table-search" placeholder="Search comments or IDs...">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="table-container">
+                    <table id="responses-table">
+                        <thead>
+                            <tr>
+                                <th>Student ID</th>
+                                <th>Academic Year</th>
+                                <th>Major</th>
+                                <th>Facility Rated</th>
+                                <th>Score</th>
+                                <th>Sentiment</th>
+                                <th>Date Submitted</th>
+                                <th>Feedback Comment</th>
+                            </tr>
+                        </thead>
+                        <tbody id="table-body">
+                            <!-- Content loaded dynamically via JS -->
+                            <tr>
+                                <td colspan="8" class="loading-row">
+                                    <i class="fa-solid fa-spinner fa-spin"></i> Loading survey data...
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="table-footer">
+                    <div class="pagination-info">
+                        Showing <span id="page-start">0</span> to <span id="page-end">0</span> of <span id="total-records">0</span> responses
+                    </div>
+                    <div class="pagination-controls">
+                        <button id="btn-prev" class="btn-pagination" disabled><i class="fa-solid fa-chevron-left"></i> Prev</button>
+                        <span class="page-number">Page <span id="current-page">1</span> of <span id="total-pages">1</span></span>
+                        <button id="btn-next" class="btn-pagination" disabled>Next <i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- ================= STUDENT FEEDBACK PORTAL VIEW ================= -->
+        <div id="student-portal" class="portal-view hidden">
+            <section class="feedback-form-section">
+                <!-- Form Form Card -->
+                <div id="form-container" class="feedback-form-card glass-card">
+                    <div class="form-header">
+                        <h2><i class="fa-solid fa-pen-to-square"></i> Submit Campus Feedback</h2>
+                        <p>Share your experiences with campus facilities to help improve student life.</p>
+                    </div>
+                    
+                    <form id="feedback-form" novalidate>
+                        <div class="form-grid">
+                            <!-- Student ID -->
+                            <div class="form-group">
+                                <label for="form-student-id"><i class="fa-solid fa-id-card"></i> Student ID</label>
+                                <input type="text" id="form-student-id" placeholder="e.g., STU-2025-0105" required>
+                                <span class="error-text" id="err-student-id">Student ID is required</span>
+                            </div>
+                            
+                            <!-- Academic Year -->
+                            <div class="form-group">
+                                <label for="form-year"><i class="fa-solid fa-calendar-days"></i> Academic Year</label>
+                                <select id="form-year" required>
+                                    <option value="" disabled selected>Select Academic Year</option>
+                                    <option value="1st Year">1st Year</option>
+                                    <option value="2nd Year">2nd Year</option>
+                                    <option value="3rd Year">3rd Year</option>
+                                    <option value="4th Year">4th Year</option>
+                                    <option value="Postgraduate">Postgraduate</option>
+                                </select>
+                                <span class="error-text" id="err-year">Academic year is required</span>
+                            </div>
+                            
+                            <!-- Major -->
+                            <div class="form-group">
+                                <label for="form-major"><i class="fa-solid fa-book-open"></i> Academic Major</label>
+                                <select id="form-major" required>
+                                    <option value="" disabled selected>Select Major</option>
+                                    <option value="Computer Science">Computer Science</option>
+                                    <option value="Mechanical Engineering">Mechanical Engineering</option>
+                                    <option value="Business Administration">Business Administration</option>
+                                    <option value="Psychology">Psychology</option>
+                                    <option value="Biology">Biology</option>
+                                    <option value="Art & Design">Art & Design</option>
+                                </select>
+                                <span class="error-text" id="err-major">Major is required</span>
+                            </div>
+                            
+                            <!-- Facility Rated -->
+                            <div class="form-group">
+                                <label for="form-facility"><i class="fa-solid fa-building"></i> Facility to Rate</label>
+                                <select id="form-facility" required>
+                                    <option value="" disabled selected>Select Campus Facility</option>
+                                    <option value="Library">Library</option>
+                                    <option value="Cafeteria">Cafeteria</option>
+                                    <option value="Sports Center">Sports Center</option>
+                                    <option value="Student Union">Student Union</option>
+                                    <option value="Computer Labs">Computer Labs</option>
+                                    <option value="Health Center">Health Center</option>
+                                </select>
+                                <span class="error-text" id="err-facility">Facility is required</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Star Selection -->
+                        <div class="form-group star-rating-form-group">
+                            <label><i class="fa-solid fa-circle-half-stroke"></i> Satisfaction Rating</label>
+                            <div class="star-rating-selector" id="form-star-rating">
+                                <i class="fa-regular fa-star" data-value="1"></i>
+                                <i class="fa-regular fa-star" data-value="2"></i>
+                                <i class="fa-regular fa-star" data-value="3"></i>
+                                <i class="fa-regular fa-star" data-value="4"></i>
+                                <i class="fa-regular fa-star" data-value="5"></i>
+                            </div>
+                            <input type="hidden" id="form-score-value" value="">
+                            <span class="error-text" id="err-score">Satisfaction score is required</span>
+                        </div>
+                        
+                        <!-- Feedback Comment -->
+                        <div class="form-group">
+                            <label for="form-comment"><i class="fa-solid fa-comment-dots"></i> Detailed Comments</label>
+                            <textarea id="form-comment" rows="4" placeholder="Describe your experience at this facility (facilities quality, staff friendliness, resources availability, etc.)..." required></textarea>
+                            <div class="textarea-footer">
+                                <span class="error-text" id="err-comment">Comment must be between 5 and 500 characters</span>
+                                <span class="char-counter"><span id="char-count">0</span> / 500</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Submit Form -->
+                        <button type="submit" id="btn-submit-feedback" class="btn-primary btn-submit">
+                            <i class="fa-solid fa-paper-plane"></i> Submit Feedback
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Success Message Display Card -->
+                <div id="success-card" class="success-card glass-card hidden">
+                    <div class="success-badge-icon"><i class="fa-solid fa-circle-check"></i></div>
+                    <h2>Feedback Submitted!</h2>
+                    <p>Your response has been saved and integrated into the Administrator's Dashboard metrics immediately.</p>
+                    
+                    <div class="success-actions">
+                        <button id="btn-goto-analytics" class="btn-primary">
+                            <i class="fa-solid fa-chart-line"></i> View Analytics Dashboard
+                        </button>
+                        <button id="btn-reset-form" class="btn-outline">
+                            <i class="fa-solid fa-plus"></i> Submit Another Feedback
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- Footer -->
+        <footer class="app-footer">
+            <p>&copy; 2026 Campus Pulse. Built for University Administrators & Students.</p>
+        </footer>
+    </div>
+    
+    <!-- Main JS Application -->
+    <script src="app.js"></script>
+</body>
+</html>

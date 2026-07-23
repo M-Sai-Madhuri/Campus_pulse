@@ -1,0 +1,22 @@
+{
+    "overall_average_score": 3.52,
+    "total_responses": 600,
+    "highest_performing_facility": {
+        "facility": "Library",
+        "score": 4.02
+    },
+    "lowest_performing_facility": {
+        "facility": "Cafeteria",
+        "score": 2.85
+    },
+    "sentiment_distribution": {
+        "High": 324,
+        "Medium": 161,
+        "Low": 115
+    },
+    "sentiment_percentages": {
+        "High": 54.0,
+        "Medium": 26.83,
+        "Low": 19.17
+    }
+}

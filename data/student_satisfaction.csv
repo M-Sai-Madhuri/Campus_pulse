@@ -1,0 +1,602 @@
+student_id,academic_year,major,facility_rated,satisfaction_score,timestamp,feedback_comment
+STU-2025-0061,Postgraduate,Business Administration,Student Union,4,2025-07-11 21:45:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2025-0466,Postgraduate,Psychology,Cafeteria,1,2025-07-13 01:32:15,Extremely dirty and outdated. Avoid if possible.
+STU-2024-0214,2nd Year,Art & Design,Student Union,3,2025-07-13 14:28:15,"Okay, but needs better maintenance."
+STU-2024-0066,4th Year,Mechanical Engineering,Cafeteria,3,2025-07-13 16:16:15,"Services are standard, nothing exceptional."
+STU-2025-0341,4th Year,Business Administration,Sports Center,2,2025-07-13 21:55:15,Understaffed and crowded. Not a great experience.
+STU-2023-0004,4th Year,Biology,Sports Center,5,2025-07-14 18:11:15,"Modern, clean, and extremely useful for my studies."
+STU-2024-0494,Postgraduate,Biology,Student Union,4,2025-07-15 05:09:15,Satisfied with the available resources.
+STU-2024-0492,2nd Year,Art & Design,Cafeteria,3,2025-07-15 19:43:15,"It's fine, but could be updated."
+STU-2024-0282,2nd Year,Art & Design,Sports Center,5,2025-07-15 22:03:15,Always a great experience here.
+STU-2024-0477,Postgraduate,Business Administration,Sports Center,4,2025-07-18 11:06:15,"Great place, no major complaints."
+STU-2023-0315,4th Year,Mechanical Engineering,Sports Center,3,2025-07-18 19:26:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2023-0159,1st Year,Business Administration,Cafeteria,3,2025-07-19 17:43:15,"Decent, but there is definitely room for improvement."
+STU-2025-0173,Postgraduate,Biology,Health Center,4,2025-07-25 08:26:15,Satisfied with the available resources.
+STU-2023-0133,1st Year,Psychology,Cafeteria,3,2025-07-25 13:47:15,"Decent, but there is definitely room for improvement."
+STU-2025-0002,Postgraduate,Computer Science,Computer Labs,4,2025-07-26 14:40:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2024-0580,4th Year,Psychology,Student Union,5,2025-07-27 03:37:15,Always a great experience here.
+STU-2025-0233,3rd Year,Business Administration,Student Union,5,2025-07-28 07:36:15,"Modern, clean, and extremely useful for my studies."
+STU-2023-0232,2nd Year,Biology,Health Center,4,2025-07-28 16:31:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2025-0473,2nd Year,Psychology,Sports Center,2,2025-07-29 05:03:15,Dissatisfied with how this facility is managed.
+STU-2023-0439,3rd Year,Business Administration,Student Union,5,2025-07-29 08:06:15,Always a great experience here.
+STU-2025-0515,2nd Year,Computer Science,Sports Center,5,2025-07-31 01:23:15,Absolutely love using this facility. Highly recommended.
+STU-2024-0052,2nd Year,Art & Design,Library,4,2025-07-31 03:41:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2024-0049,2nd Year,Computer Science,Sports Center,4,2025-07-31 23:40:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2025-0332,3rd Year,Biology,Library,5,2025-08-01 19:40:15,Always a great experience here.
+STU-2023-0224,3rd Year,Mechanical Engineering,Library,5,2025-08-01 23:26:15,Absolutely love using this facility. Highly recommended.
+STU-2024-0194,4th Year,Biology,Computer Labs,5,2025-08-02 03:25:15,Always a great experience here.
+STU-2023-0046,1st Year,Art & Design,Student Union,5,2025-08-02 12:48:15,"Exceeded my expectations, keep it up."
+STU-2025-0572,3rd Year,Biology,Computer Labs,4,2025-08-02 22:24:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2023-0006,3rd Year,Business Administration,Computer Labs,3,2025-08-03 11:56:15,"It's fine, but could be updated."
+STU-2024-0525,3rd Year,Psychology,Health Center,2,2025-08-03 13:21:15,Equipment is often broken or outdated.
+STU-2025-0256,4th Year,Mechanical Engineering,Cafeteria,3,2025-08-04 13:45:15,"Services are standard, nothing exceptional."
+STU-2025-0547,2nd Year,Psychology,Library,4,2025-08-05 06:26:15,Staff is friendly and the equipment is in good condition.
+STU-2025-0419,3rd Year,Computer Science,Computer Labs,4,2025-08-06 17:41:15,"Great place, no major complaints."
+STU-2024-0170,3rd Year,Art & Design,Student Union,5,2025-08-06 22:05:15,Absolutely love using this facility. Highly recommended.
+STU-2025-0258,3rd Year,Psychology,Sports Center,1,2025-08-07 07:02:15,Completely unusable. Frustrated with the lack of resources.
+STU-2024-0560,4th Year,Art & Design,Sports Center,5,2025-08-07 13:14:15,Absolutely love using this facility. Highly recommended.
+STU-2025-0099,Postgraduate,Mechanical Engineering,Sports Center,1,2025-08-08 05:45:15,Completely unusable. Frustrated with the lack of resources.
+STU-2023-0585,1st Year,Mechanical Engineering,Health Center,4,2025-08-08 05:56:15,"Great place, no major complaints."
+STU-2023-0029,4th Year,Business Administration,Student Union,3,2025-08-08 10:08:15,"Decent, but there is definitely room for improvement."
+STU-2024-0306,2nd Year,Biology,Cafeteria,4,2025-08-08 16:59:15,Satisfied with the available resources.
+STU-2023-0445,2nd Year,Business Administration,Computer Labs,5,2025-08-08 20:03:15,"Modern, clean, and extremely useful for my studies."
+STU-2024-0296,2nd Year,Biology,Student Union,3,2025-08-10 05:56:15,"Okay, but needs better maintenance."
+STU-2025-0035,4th Year,Mechanical Engineering,Cafeteria,2,2025-08-10 07:14:15,Dissatisfied with how this facility is managed.
+STU-2024-0298,3rd Year,Art & Design,Library,4,2025-08-10 15:26:15,Staff is friendly and the equipment is in good condition.
+STU-2025-0250,4th Year,Business Administration,Student Union,2,2025-08-10 17:55:15,Cleanliness could be much better.
+STU-2023-0382,Postgraduate,Mechanical Engineering,Cafeteria,4,2025-08-11 06:49:15,"Great place, no major complaints."
+STU-2024-0073,4th Year,Business Administration,Computer Labs,4,2025-08-11 19:20:15,Staff is friendly and the equipment is in good condition.
+STU-2023-0308,Postgraduate,Mechanical Engineering,Student Union,3,2025-08-12 06:04:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2024-0531,4th Year,Computer Science,Student Union,3,2025-08-12 21:08:15,"Okay, but needs better maintenance."
+STU-2025-0223,4th Year,Art & Design,Cafeteria,4,2025-08-13 11:16:15,Staff is friendly and the equipment is in good condition.
+STU-2025-0436,Postgraduate,Business Administration,Library,2,2025-08-13 19:24:15,Cleanliness could be much better.
+STU-2025-0198,Postgraduate,Computer Science,Health Center,4,2025-08-13 22:33:15,"Great place, no major complaints."
+STU-2023-0101,1st Year,Business Administration,Student Union,2,2025-08-14 00:58:15,Needs improvement. The service is too slow.
+STU-2025-0406,2nd Year,Psychology,Library,1,2025-08-14 12:43:15,Completely unusable. Frustrated with the lack of resources.
+STU-2025-0476,3rd Year,Business Administration,Health Center,5,2025-08-14 14:51:15,Always a great experience here.
+STU-2023-0304,4th Year,Biology,Library,4,2025-08-14 16:05:15,Good service and clean environment.
+STU-2023-0362,4th Year,Art & Design,Health Center,3,2025-08-14 21:29:15,"Decent, but there is definitely room for improvement."
+STU-2025-0353,2nd Year,Psychology,Sports Center,5,2025-08-16 02:10:15,"Modern, clean, and extremely useful for my studies."
+STU-2023-0022,Postgraduate,Computer Science,Library,5,2025-08-16 06:16:15,"Exceeded my expectations, keep it up."
+STU-2023-0040,3rd Year,Psychology,Sports Center,5,2025-08-17 12:56:15,Always a great experience here.
+STU-2025-0566,3rd Year,Psychology,Computer Labs,4,2025-08-18 10:47:15,"Great place, no major complaints."
+STU-2025-0429,3rd Year,Business Administration,Student Union,3,2025-08-18 18:35:15,"It's fine, but could be updated."
+STU-2025-0337,3rd Year,Computer Science,Library,4,2025-08-18 23:05:15,"Great place, no major complaints."
+STU-2023-0129,2nd Year,Psychology,Health Center,5,2025-08-19 04:17:15,Absolutely love using this facility. Highly recommended.
+STU-2025-0187,3rd Year,Mechanical Engineering,Sports Center,5,2025-08-20 05:07:15,Excellent facilities and helpful staff!
+STU-2023-0186,2nd Year,Psychology,Computer Labs,4,2025-08-21 01:22:15,Satisfied with the available resources.
+STU-2024-0212,Postgraduate,Business Administration,Cafeteria,2,2025-08-21 23:41:15,Needs improvement. The service is too slow.
+STU-2025-0038,2nd Year,Biology,Computer Labs,2,2025-08-22 02:09:15,Dissatisfied with how this facility is managed.
+STU-2025-0583,Postgraduate,Psychology,Computer Labs,4,2025-08-23 21:40:15,Satisfied with the available resources.
+STU-2024-0344,1st Year,Business Administration,Student Union,3,2025-08-24 12:24:15,"It's fine, but could be updated."
+STU-2024-0400,Postgraduate,Art & Design,Student Union,5,2025-08-24 15:35:15,Excellent facilities and helpful staff!
+STU-2024-0380,1st Year,Psychology,Sports Center,3,2025-08-25 03:22:15,"Decent, but there is definitely room for improvement."
+STU-2024-0280,3rd Year,Business Administration,Health Center,1,2025-08-26 09:03:15,Completely unusable. Frustrated with the lack of resources.
+STU-2024-0193,3rd Year,Computer Science,Health Center,5,2025-08-27 08:05:15,Always a great experience here.
+STU-2024-0539,1st Year,Biology,Computer Labs,1,2025-08-27 08:06:15,Extremely dirty and outdated. Avoid if possible.
+STU-2024-0330,1st Year,Art & Design,Health Center,4,2025-08-28 00:51:15,Staff is friendly and the equipment is in good condition.
+STU-2023-0168,4th Year,Computer Science,Library,5,2025-08-28 01:33:15,Absolutely love using this facility. Highly recommended.
+STU-2024-0343,1st Year,Computer Science,Library,4,2025-08-28 08:05:15,Satisfied with the available resources.
+STU-2023-0523,1st Year,Biology,Library,5,2025-08-31 21:08:15,"Exceeded my expectations, keep it up."
+STU-2024-0587,3rd Year,Mechanical Engineering,Health Center,4,2025-08-31 22:06:15,Good service and clean environment.
+STU-2023-0278,1st Year,Psychology,Sports Center,5,2025-09-01 10:16:15,"Exceeded my expectations, keep it up."
+STU-2023-0397,2nd Year,Psychology,Library,5,2025-09-01 15:47:15,Absolutely love using this facility. Highly recommended.
+STU-2025-0379,4th Year,Biology,Cafeteria,5,2025-09-02 12:20:15,"Exceeded my expectations, keep it up."
+STU-2023-0221,3rd Year,Mechanical Engineering,Health Center,4,2025-09-03 07:14:15,Satisfied with the available resources.
+STU-2025-0543,3rd Year,Biology,Computer Labs,4,2025-09-03 14:24:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2024-0544,2nd Year,Art & Design,Health Center,4,2025-09-03 21:06:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2025-0087,3rd Year,Computer Science,Student Union,5,2025-09-04 01:50:15,"Modern, clean, and extremely useful for my studies."
+STU-2023-0019,3rd Year,Biology,Cafeteria,3,2025-09-04 08:46:15,"It's fine, but could be updated."
+STU-2023-0030,4th Year,Art & Design,Sports Center,5,2025-09-04 19:39:15,"Exceeded my expectations, keep it up."
+STU-2024-0356,Postgraduate,Biology,Health Center,5,2025-09-04 20:09:15,Absolutely love using this facility. Highly recommended.
+STU-2025-0257,4th Year,Business Administration,Computer Labs,1,2025-09-05 01:35:15,Extremely dirty and outdated. Avoid if possible.
+STU-2025-0495,Postgraduate,Biology,Sports Center,3,2025-09-05 03:31:15,"Okay, but needs better maintenance."
+STU-2023-0458,2nd Year,Art & Design,Library,4,2025-09-05 11:27:15,Good service and clean environment.
+STU-2024-0522,2nd Year,Computer Science,Library,5,2025-09-06 07:09:15,"Modern, clean, and extremely useful for my studies."
+STU-2023-0158,2nd Year,Biology,Sports Center,5,2025-09-06 10:22:15,Excellent facilities and helpful staff!
+STU-2025-0083,3rd Year,Business Administration,Cafeteria,3,2025-09-07 17:46:15,"Decent, but there is definitely room for improvement."
+STU-2023-0120,Postgraduate,Psychology,Library,4,2025-09-08 02:34:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2025-0082,2nd Year,Mechanical Engineering,Cafeteria,2,2025-09-08 06:40:15,Cleanliness could be much better.
+STU-2025-0165,Postgraduate,Psychology,Library,5,2025-09-08 09:08:15,Always a great experience here.
+STU-2025-0150,4th Year,Art & Design,Sports Center,4,2025-09-08 16:29:15,Good service and clean environment.
+STU-2023-0116,4th Year,Computer Science,Sports Center,3,2025-09-09 01:22:15,"It's fine, but could be updated."
+STU-2024-0503,3rd Year,Biology,Sports Center,4,2025-09-10 03:30:15,"Great place, no major complaints."
+STU-2024-0181,2nd Year,Mechanical Engineering,Sports Center,3,2025-09-10 12:58:15,"Services are standard, nothing exceptional."
+STU-2024-0431,2nd Year,Psychology,Sports Center,4,2025-09-10 14:37:15,Satisfied with the available resources.
+STU-2025-0563,1st Year,Mechanical Engineering,Cafeteria,3,2025-09-11 00:29:15,"Services are standard, nothing exceptional."
+STU-2024-0449,1st Year,Business Administration,Computer Labs,3,2025-09-15 23:12:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2024-0243,2nd Year,Biology,Health Center,3,2025-09-16 01:59:15,"Decent, but there is definitely room for improvement."
+STU-2025-0118,4th Year,Computer Science,Cafeteria,2,2025-09-16 21:55:15,Cleanliness could be much better.
+STU-2024-0144,3rd Year,Art & Design,Student Union,2,2025-09-17 06:23:15,Understaffed and crowded. Not a great experience.
+STU-2024-0015,Postgraduate,Psychology,Sports Center,3,2025-09-20 04:58:15,"Decent, but there is definitely room for improvement."
+STU-2025-0373,2nd Year,Biology,Cafeteria,2,2025-09-20 17:47:15,Cleanliness could be much better.
+STU-2025-0401,4th Year,Business Administration,Student Union,3,2025-09-20 19:44:15,"Decent, but there is definitely room for improvement."
+STU-2025-0592,Postgraduate,Computer Science,Sports Center,5,2025-09-21 05:39:15,Absolutely love using this facility. Highly recommended.
+STU-2024-0582,3rd Year,Computer Science,Computer Labs,5,2025-09-21 15:29:15,Excellent facilities and helpful staff!
+STU-2024-0450,1st Year,Computer Science,Cafeteria,3,2025-09-21 16:21:15,"It's fine, but could be updated."
+STU-2023-0425,4th Year,Psychology,Library,5,2025-09-22 10:44:15,Excellent facilities and helpful staff!
+STU-2024-0311,2nd Year,Mechanical Engineering,Sports Center,5,2025-09-23 03:25:15,Excellent facilities and helpful staff!
+STU-2024-0213,1st Year,Art & Design,Health Center,3,2025-09-23 16:29:15,"Okay, but needs better maintenance."
+STU-2024-0163,4th Year,Computer Science,Library,4,2025-09-24 14:35:15,Satisfied with the available resources.
+STU-2023-0157,Postgraduate,Mechanical Engineering,Cafeteria,2,2025-09-25 07:27:15,Understaffed and crowded. Not a great experience.
+STU-2024-0534,3rd Year,Art & Design,Health Center,4,2025-09-26 06:24:15,"Great place, no major complaints."
+STU-2025-0195,2nd Year,Business Administration,Computer Labs,4,2025-09-26 13:55:15,Good service and clean environment.
+STU-2025-0505,3rd Year,Psychology,Library,5,2025-09-26 16:39:15,Absolutely love using this facility. Highly recommended.
+STU-2023-0205,3rd Year,Biology,Cafeteria,3,2025-09-27 17:38:15,"It's fine, but could be updated."
+STU-2024-0340,2nd Year,Art & Design,Library,3,2025-09-28 01:12:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2023-0072,2nd Year,Mechanical Engineering,Cafeteria,2,2025-09-28 10:40:15,Needs improvement. The service is too slow.
+STU-2024-0152,Postgraduate,Psychology,Computer Labs,4,2025-09-29 02:08:15,Good service and clean environment.
+STU-2024-0409,1st Year,Biology,Cafeteria,5,2025-09-29 05:47:15,"Modern, clean, and extremely useful for my studies."
+STU-2023-0391,1st Year,Art & Design,Student Union,1,2025-09-30 02:56:15,Terrible service. Needs immediate attention from the admin.
+STU-2023-0567,2nd Year,Biology,Library,5,2025-10-01 02:01:15,Always a great experience here.
+STU-2025-0069,Postgraduate,Psychology,Computer Labs,4,2025-10-01 12:22:15,Staff is friendly and the equipment is in good condition.
+STU-2025-0210,Postgraduate,Computer Science,Sports Center,2,2025-10-01 20:55:15,Dissatisfied with how this facility is managed.
+STU-2023-0556,1st Year,Art & Design,Library,3,2025-10-01 22:10:15,"Okay, but needs better maintenance."
+STU-2023-0412,1st Year,Art & Design,Cafeteria,3,2025-10-03 03:49:15,"It's fine, but could be updated."
+STU-2023-0363,3rd Year,Art & Design,Library,5,2025-10-04 11:42:15,Always a great experience here.
+STU-2025-0528,4th Year,Psychology,Health Center,5,2025-10-04 15:35:15,Excellent facilities and helpful staff!
+STU-2023-0345,Postgraduate,Biology,Cafeteria,3,2025-10-05 16:44:15,"Okay, but needs better maintenance."
+STU-2025-0331,4th Year,Computer Science,Health Center,1,2025-10-06 14:58:15,Unfriendly staff and horrible facilities.
+STU-2025-0480,4th Year,Biology,Computer Labs,4,2025-10-07 20:52:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2025-0548,4th Year,Biology,Cafeteria,3,2025-10-08 12:19:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2024-0524,3rd Year,Business Administration,Student Union,2,2025-10-08 14:21:15,Understaffed and crowded. Not a great experience.
+STU-2025-0281,1st Year,Mechanical Engineering,Student Union,5,2025-10-09 14:20:15,"Modern, clean, and extremely useful for my studies."
+STU-2024-0350,Postgraduate,Art & Design,Cafeteria,2,2025-10-10 00:47:15,Understaffed and crowded. Not a great experience.
+STU-2024-0454,3rd Year,Art & Design,Health Center,3,2025-10-10 11:27:15,"It's fine, but could be updated."
+STU-2025-0553,2nd Year,Art & Design,Health Center,5,2025-10-11 05:01:15,Absolutely love using this facility. Highly recommended.
+STU-2025-0597,2nd Year,Biology,Cafeteria,2,2025-10-11 07:03:15,Equipment is often broken or outdated.
+STU-2024-0506,Postgraduate,Psychology,Cafeteria,2,2025-10-11 14:58:15,Understaffed and crowded. Not a great experience.
+STU-2025-0228,4th Year,Computer Science,Student Union,4,2025-10-12 05:45:15,Satisfied with the available resources.
+STU-2023-0584,4th Year,Art & Design,Computer Labs,3,2025-10-13 20:06:15,"Okay, but needs better maintenance."
+STU-2025-0235,3rd Year,Mechanical Engineering,Library,2,2025-10-15 04:00:15,Cleanliness could be much better.
+STU-2024-0513,2nd Year,Business Administration,Student Union,3,2025-10-15 18:25:15,"Services are standard, nothing exceptional."
+STU-2023-0447,3rd Year,Biology,Computer Labs,3,2025-10-16 04:01:15,"Okay, but needs better maintenance."
+STU-2025-0314,Postgraduate,Biology,Library,5,2025-10-16 07:13:15,Always a great experience here.
+STU-2023-0303,2nd Year,Psychology,Sports Center,3,2025-10-16 12:15:15,"Decent, but there is definitely room for improvement."
+STU-2024-0313,1st Year,Psychology,Sports Center,2,2025-10-16 13:44:15,Cleanliness could be much better.
+STU-2025-0092,3rd Year,Biology,Library,4,2025-10-16 14:42:15,Staff is friendly and the equipment is in good condition.
+STU-2023-0464,1st Year,Computer Science,Sports Center,3,2025-10-17 02:11:15,"It's fine, but could be updated."
+STU-2023-0545,1st Year,Psychology,Cafeteria,2,2025-10-17 10:48:15,Needs improvement. The service is too slow.
+STU-2024-0096,3rd Year,Business Administration,Cafeteria,1,2025-10-17 22:34:15,Very disappointed. A waste of campus fees.
+STU-2025-0562,Postgraduate,Art & Design,Computer Labs,3,2025-10-18 21:55:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2025-0374,1st Year,Business Administration,Library,4,2025-10-19 01:02:15,"Great place, no major complaints."
+STU-2024-0422,3rd Year,Biology,Student Union,5,2025-10-20 12:24:15,Always a great experience here.
+STU-2024-0064,1st Year,Mechanical Engineering,Health Center,3,2025-10-20 16:28:15,"Decent, but there is definitely room for improvement."
+STU-2023-0586,3rd Year,Art & Design,Library,4,2025-10-21 12:04:15,Staff is friendly and the equipment is in good condition.
+STU-2025-0486,Postgraduate,Computer Science,Cafeteria,1,2025-10-21 13:42:15,Terrible service. Needs immediate attention from the admin.
+STU-2025-0239,2nd Year,Business Administration,Computer Labs,3,2025-10-21 16:42:15,"Services are standard, nothing exceptional."
+STU-2024-0509,4th Year,Psychology,Library,2,2025-10-22 11:50:15,Needs improvement. The service is too slow.
+STU-2025-0467,Postgraduate,Psychology,Cafeteria,1,2025-10-24 18:07:15,Extremely dirty and outdated. Avoid if possible.
+STU-2023-0574,2nd Year,Art & Design,Student Union,5,2025-10-25 06:20:15,"Modern, clean, and extremely useful for my studies."
+STU-2023-0248,1st Year,Art & Design,Computer Labs,3,2025-10-27 06:53:15,"It's fine, but could be updated."
+STU-2023-0389,Postgraduate,Psychology,Cafeteria,5,2025-10-28 03:44:15,Absolutely love using this facility. Highly recommended.
+STU-2024-0155,2nd Year,Computer Science,Student Union,2,2025-10-28 09:07:15,Dissatisfied with how this facility is managed.
+STU-2023-0514,2nd Year,Mechanical Engineering,Health Center,5,2025-10-28 11:28:15,Always a great experience here.
+STU-2025-0236,1st Year,Business Administration,Sports Center,5,2025-10-29 07:45:15,"Modern, clean, and extremely useful for my studies."
+STU-2025-0297,1st Year,Psychology,Sports Center,5,2025-10-31 06:31:15,Excellent facilities and helpful staff!
+STU-2025-0542,4th Year,Computer Science,Library,5,2025-11-01 12:48:15,Absolutely love using this facility. Highly recommended.
+STU-2025-0499,Postgraduate,Mechanical Engineering,Sports Center,5,2025-11-02 10:01:15,"Modern, clean, and extremely useful for my studies."
+STU-2025-0001,1st Year,Computer Science,Health Center,3,2025-11-02 17:14:15,"Decent, but there is definitely room for improvement."
+STU-2023-0453,Postgraduate,Art & Design,Computer Labs,5,2025-11-03 10:04:15,"Exceeded my expectations, keep it up."
+STU-2023-0532,Postgraduate,Art & Design,Computer Labs,4,2025-11-03 10:22:15,Satisfied with the available resources.
+STU-2023-0558,Postgraduate,Art & Design,Health Center,3,2025-11-03 12:08:15,"It's fine, but could be updated."
+STU-2025-0103,4th Year,Biology,Computer Labs,5,2025-11-04 04:51:15,"Modern, clean, and extremely useful for my studies."
+STU-2023-0395,2nd Year,Psychology,Library,3,2025-11-04 05:10:15,"Services are standard, nothing exceptional."
+STU-2023-0146,4th Year,Computer Science,Cafeteria,4,2025-11-04 10:13:15,Staff is friendly and the equipment is in good condition.
+STU-2025-0008,2nd Year,Art & Design,Library,2,2025-11-04 21:32:15,Equipment is often broken or outdated.
+STU-2023-0132,2nd Year,Art & Design,Health Center,5,2025-11-05 11:32:15,"Modern, clean, and extremely useful for my studies."
+STU-2024-0416,1st Year,Biology,Health Center,4,2025-11-05 11:59:15,Good service and clean environment.
+STU-2024-0107,3rd Year,Art & Design,Student Union,2,2025-11-07 21:17:15,Dissatisfied with how this facility is managed.
+STU-2025-0465,Postgraduate,Business Administration,Health Center,3,2025-11-09 15:30:15,"Services are standard, nothing exceptional."
+STU-2023-0456,4th Year,Mechanical Engineering,Sports Center,5,2025-11-09 23:47:15,"Exceeded my expectations, keep it up."
+STU-2023-0206,4th Year,Computer Science,Student Union,3,2025-11-10 03:06:15,"Okay, but needs better maintenance."
+STU-2025-0410,1st Year,Business Administration,Health Center,3,2025-11-10 13:42:15,"Decent, but there is definitely room for improvement."
+STU-2023-0105,2nd Year,Business Administration,Health Center,1,2025-11-10 18:02:15,Terrible service. Needs immediate attention from the admin.
+STU-2024-0305,Postgraduate,Art & Design,Health Center,5,2025-11-14 11:29:15,"Modern, clean, and extremely useful for my studies."
+STU-2025-0081,1st Year,Art & Design,Library,5,2025-11-14 19:20:15,Excellent facilities and helpful staff!
+STU-2025-0385,2nd Year,Mechanical Engineering,Cafeteria,3,2025-11-15 09:52:15,"Services are standard, nothing exceptional."
+STU-2024-0196,1st Year,Biology,Health Center,2,2025-11-15 10:55:15,Cleanliness could be much better.
+STU-2025-0287,1st Year,Mechanical Engineering,Cafeteria,2,2025-11-15 12:43:15,Cleanliness could be much better.
+STU-2024-0220,1st Year,Art & Design,Student Union,5,2025-11-18 11:28:15,Absolutely love using this facility. Highly recommended.
+STU-2024-0564,Postgraduate,Business Administration,Cafeteria,1,2025-11-18 12:48:15,Unfriendly staff and horrible facilities.
+STU-2024-0091,3rd Year,Mechanical Engineering,Student Union,3,2025-11-20 22:44:15,"It's fine, but could be updated."
+STU-2024-0489,Postgraduate,Biology,Sports Center,3,2025-11-21 12:20:15,"Decent, but there is definitely room for improvement."
+STU-2024-0433,4th Year,Biology,Library,5,2025-11-21 17:28:15,"Modern, clean, and extremely useful for my studies."
+STU-2023-0428,4th Year,Art & Design,Cafeteria,2,2025-11-21 23:26:15,Cleanliness could be much better.
+STU-2023-0520,4th Year,Mechanical Engineering,Computer Labs,3,2025-11-23 04:39:15,"Okay, but needs better maintenance."
+STU-2023-0414,3rd Year,Psychology,Sports Center,4,2025-11-23 11:03:15,Good service and clean environment.
+STU-2024-0055,1st Year,Computer Science,Sports Center,3,2025-11-23 13:33:15,"It's fine, but could be updated."
+STU-2025-0041,1st Year,Computer Science,Computer Labs,3,2025-11-23 17:26:15,"Okay, but needs better maintenance."
+STU-2025-0045,3rd Year,Mechanical Engineering,Health Center,4,2025-11-24 04:58:15,Satisfied with the available resources.
+STU-2023-0470,3rd Year,Psychology,Student Union,3,2025-11-26 06:30:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2025-0413,3rd Year,Mechanical Engineering,Sports Center,2,2025-11-26 12:23:15,Needs improvement. The service is too slow.
+STU-2024-0044,1st Year,Computer Science,Health Center,3,2025-11-27 22:05:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2024-0071,4th Year,Computer Science,Health Center,3,2025-11-27 22:47:15,"It's fine, but could be updated."
+STU-2023-0376,Postgraduate,Computer Science,Cafeteria,2,2025-11-28 20:01:15,Understaffed and crowded. Not a great experience.
+STU-2023-0590,2nd Year,Art & Design,Health Center,4,2025-11-29 23:35:15,Satisfied with the available resources.
+STU-2024-0346,4th Year,Mechanical Engineering,Library,3,2025-11-30 01:46:15,"Services are standard, nothing exceptional."
+STU-2025-0097,2nd Year,Mechanical Engineering,Cafeteria,3,2025-11-30 12:04:15,"It's fine, but could be updated."
+STU-2023-0536,4th Year,Business Administration,Cafeteria,2,2025-11-30 13:59:15,Equipment is often broken or outdated.
+STU-2025-0351,4th Year,Biology,Cafeteria,2,2025-12-02 00:50:15,Needs improvement. The service is too slow.
+STU-2024-0333,3rd Year,Computer Science,Library,5,2025-12-02 06:03:15,Excellent facilities and helpful staff!
+STU-2025-0197,Postgraduate,Biology,Cafeteria,2,2025-12-03 00:53:15,Understaffed and crowded. Not a great experience.
+STU-2025-0063,4th Year,Art & Design,Cafeteria,3,2025-12-04 05:09:15,"It's fine, but could be updated."
+STU-2023-0402,Postgraduate,Biology,Computer Labs,4,2025-12-04 10:28:15,Satisfied with the available resources.
+STU-2025-0238,3rd Year,Art & Design,Library,4,2025-12-06 22:21:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2024-0253,4th Year,Mechanical Engineering,Cafeteria,1,2025-12-07 01:22:15,Very disappointed. A waste of campus fees.
+STU-2025-0018,Postgraduate,Business Administration,Health Center,3,2025-12-09 01:37:15,"Services are standard, nothing exceptional."
+STU-2025-0290,3rd Year,Art & Design,Library,5,2025-12-10 00:06:15,"Exceeded my expectations, keep it up."
+STU-2023-0139,2nd Year,Psychology,Computer Labs,4,2025-12-10 10:45:15,Good service and clean environment.
+STU-2025-0272,4th Year,Mechanical Engineering,Cafeteria,2,2025-12-10 19:46:15,Understaffed and crowded. Not a great experience.
+STU-2025-0310,3rd Year,Art & Design,Student Union,3,2025-12-12 00:38:15,"It's fine, but could be updated."
+STU-2025-0043,Postgraduate,Computer Science,Health Center,4,2025-12-12 09:33:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2024-0392,2nd Year,Art & Design,Cafeteria,4,2025-12-12 18:22:15,Satisfied with the available resources.
+STU-2025-0138,4th Year,Art & Design,Sports Center,4,2025-12-12 18:51:15,Staff is friendly and the equipment is in good condition.
+STU-2025-0102,1st Year,Mechanical Engineering,Cafeteria,4,2025-12-13 14:42:15,Good service and clean environment.
+STU-2023-0482,4th Year,Business Administration,Sports Center,1,2025-12-13 21:44:15,Unfriendly staff and horrible facilities.
+STU-2024-0421,1st Year,Business Administration,Cafeteria,2,2025-12-14 12:06:15,Equipment is often broken or outdated.
+STU-2023-0094,3rd Year,Mechanical Engineering,Student Union,4,2025-12-15 10:04:15,Satisfied with the available resources.
+STU-2024-0424,1st Year,Art & Design,Student Union,5,2025-12-15 15:40:15,Always a great experience here.
+STU-2025-0289,2nd Year,Computer Science,Health Center,2,2025-12-15 17:52:15,Dissatisfied with how this facility is managed.
+STU-2025-0502,1st Year,Mechanical Engineering,Sports Center,3,2025-12-16 02:17:15,"Okay, but needs better maintenance."
+STU-2024-0411,1st Year,Psychology,Computer Labs,4,2025-12-17 10:14:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2023-0420,4th Year,Computer Science,Student Union,5,2025-12-17 22:32:15,Always a great experience here.
+STU-2024-0254,2nd Year,Mechanical Engineering,Sports Center,5,2025-12-18 19:15:15,"Exceeded my expectations, keep it up."
+STU-2025-0039,Postgraduate,Business Administration,Sports Center,3,2025-12-18 19:43:15,"Services are standard, nothing exceptional."
+STU-2023-0430,2nd Year,Computer Science,Cafeteria,2,2025-12-19 01:34:15,Dissatisfied with how this facility is managed.
+STU-2024-0167,4th Year,Art & Design,Library,4,2025-12-19 09:43:15,Satisfied with the available resources.
+STU-2024-0251,4th Year,Mechanical Engineering,Sports Center,4,2025-12-19 10:47:15,Satisfied with the available resources.
+STU-2025-0012,3rd Year,Computer Science,Cafeteria,4,2025-12-20 00:44:15,Good service and clean environment.
+STU-2024-0252,2nd Year,Business Administration,Computer Labs,4,2025-12-21 19:56:15,Good service and clean environment.
+STU-2023-0461,4th Year,Computer Science,Library,4,2025-12-21 20:33:15,Good service and clean environment.
+STU-2025-0418,4th Year,Mechanical Engineering,Sports Center,3,2025-12-21 21:19:15,"Decent, but there is definitely room for improvement."
+STU-2025-0443,3rd Year,Psychology,Sports Center,3,2025-12-22 07:41:15,"Decent, but there is definitely room for improvement."
+STU-2025-0497,2nd Year,Computer Science,Computer Labs,4,2025-12-22 09:35:15,Good service and clean environment.
+STU-2023-0549,4th Year,Art & Design,Computer Labs,4,2025-12-23 05:23:15,Staff is friendly and the equipment is in good condition.
+STU-2024-0089,4th Year,Psychology,Health Center,3,2025-12-23 20:20:15,"Decent, but there is definitely room for improvement."
+STU-2023-0244,Postgraduate,Mechanical Engineering,Sports Center,3,2025-12-24 10:41:15,"Okay, but needs better maintenance."
+STU-2025-0432,Postgraduate,Computer Science,Cafeteria,4,2025-12-25 16:32:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2025-0059,3rd Year,Biology,Sports Center,4,2025-12-26 01:11:15,Satisfied with the available resources.
+STU-2025-0294,2nd Year,Biology,Computer Labs,3,2025-12-26 04:55:15,"Decent, but there is definitely room for improvement."
+STU-2024-0130,Postgraduate,Art & Design,Student Union,4,2025-12-27 10:21:15,"Great place, no major complaints."
+STU-2025-0284,4th Year,Business Administration,Cafeteria,4,2025-12-27 18:13:15,Staff is friendly and the equipment is in good condition.
+STU-2024-0114,4th Year,Computer Science,Student Union,3,2025-12-28 23:09:15,"Decent, but there is definitely room for improvement."
+STU-2023-0051,2nd Year,Mechanical Engineering,Student Union,1,2025-12-29 02:18:15,Completely unusable. Frustrated with the lack of resources.
+STU-2025-0457,1st Year,Art & Design,Health Center,4,2025-12-30 02:27:15,Satisfied with the available resources.
+STU-2024-0005,3rd Year,Mechanical Engineering,Cafeteria,5,2025-12-30 15:32:15,"Modern, clean, and extremely useful for my studies."
+STU-2025-0285,3rd Year,Art & Design,Cafeteria,1,2025-12-30 22:03:15,Completely unusable. Frustrated with the lack of resources.
+STU-2025-0025,4th Year,Computer Science,Cafeteria,2,2025-12-31 13:04:15,Dissatisfied with how this facility is managed.
+STU-2023-0174,2nd Year,Business Administration,Health Center,4,2025-12-31 23:27:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2025-0540,Postgraduate,Mechanical Engineering,Health Center,4,2026-01-02 00:19:15,Good service and clean environment.
+STU-2024-0550,Postgraduate,Art & Design,Cafeteria,2,2026-01-02 21:55:15,Equipment is often broken or outdated.
+STU-2023-0479,Postgraduate,Computer Science,Sports Center,5,2026-01-04 01:43:15,"Modern, clean, and extremely useful for my studies."
+STU-2025-0309,4th Year,Biology,Student Union,1,2026-01-04 09:09:15,Unfriendly staff and horrible facilities.
+STU-2023-0211,4th Year,Computer Science,Cafeteria,4,2026-01-05 12:53:15,Good service and clean environment.
+STU-2025-0369,4th Year,Biology,Student Union,4,2026-01-06 00:21:15,Staff is friendly and the equipment is in good condition.
+STU-2024-0200,1st Year,Biology,Health Center,2,2026-01-06 22:08:15,Cleanliness could be much better.
+STU-2025-0399,1st Year,Biology,Health Center,2,2026-01-07 11:40:15,Equipment is often broken or outdated.
+STU-2025-0141,4th Year,Business Administration,Cafeteria,3,2026-01-07 20:07:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2023-0230,4th Year,Business Administration,Student Union,1,2026-01-08 07:54:15,Extremely dirty and outdated. Avoid if possible.
+STU-2024-0271,2nd Year,Psychology,Computer Labs,4,2026-01-09 10:16:15,Satisfied with the available resources.
+STU-2025-0098,3rd Year,Computer Science,Cafeteria,2,2026-01-11 17:46:15,Needs improvement. The service is too slow.
+STU-2024-0599,2nd Year,Computer Science,Health Center,2,2026-01-12 00:57:15,Cleanliness could be much better.
+STU-2025-0021,3rd Year,Psychology,Library,3,2026-01-12 21:42:15,"Decent, but there is definitely room for improvement."
+STU-2023-0009,4th Year,Business Administration,Student Union,4,2026-01-13 17:50:15,Satisfied with the available resources.
+STU-2023-0596,4th Year,Biology,Computer Labs,2,2026-01-14 04:27:15,Equipment is often broken or outdated.
+STU-2025-0231,1st Year,Computer Science,Health Center,4,2026-01-14 05:18:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2025-0143,1st Year,Business Administration,Student Union,1,2026-01-14 11:35:15,Terrible service. Needs immediate attention from the admin.
+STU-2025-0378,1st Year,Business Administration,Computer Labs,5,2026-01-15 06:19:15,Excellent facilities and helpful staff!
+STU-2024-0387,Postgraduate,Art & Design,Sports Center,4,2026-01-16 02:58:15,Satisfied with the available resources.
+STU-2024-0487,1st Year,Business Administration,Health Center,2,2026-01-16 02:59:15,Cleanliness could be much better.
+STU-2024-0227,3rd Year,Mechanical Engineering,Student Union,4,2026-01-16 04:44:15,Good service and clean environment.
+STU-2024-0153,Postgraduate,Psychology,Sports Center,1,2026-01-16 18:55:15,Unfriendly staff and horrible facilities.
+STU-2023-0176,4th Year,Psychology,Student Union,3,2026-01-16 22:13:15,"Okay, but needs better maintenance."
+STU-2023-0048,1st Year,Art & Design,Cafeteria,3,2026-01-17 07:02:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2025-0148,3rd Year,Biology,Student Union,5,2026-01-17 16:10:15,"Exceeded my expectations, keep it up."
+STU-2023-0426,2nd Year,Biology,Student Union,4,2026-01-18 03:14:15,Good service and clean environment.
+STU-2025-0209,2nd Year,Business Administration,Library,5,2026-01-18 06:26:15,Excellent facilities and helpful staff!
+STU-2023-0325,2nd Year,Computer Science,Cafeteria,3,2026-01-18 14:06:15,"It's fine, but could be updated."
+STU-2024-0371,1st Year,Mechanical Engineering,Sports Center,2,2026-01-19 10:36:15,Dissatisfied with how this facility is managed.
+STU-2025-0084,1st Year,Business Administration,Computer Labs,4,2026-01-20 01:12:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2023-0386,Postgraduate,Art & Design,Sports Center,4,2026-01-20 02:31:15,Good service and clean environment.
+STU-2023-0201,Postgraduate,Art & Design,Library,4,2026-01-20 09:17:15,Satisfied with the available resources.
+STU-2024-0125,3rd Year,Business Administration,Computer Labs,5,2026-01-21 03:26:15,Absolutely love using this facility. Highly recommended.
+STU-2024-0317,2nd Year,Biology,Sports Center,5,2026-01-22 03:01:15,Absolutely love using this facility. Highly recommended.
+STU-2025-0060,2nd Year,Mechanical Engineering,Student Union,4,2026-01-22 10:14:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2023-0469,Postgraduate,Psychology,Cafeteria,2,2026-01-22 23:38:15,Cleanliness could be much better.
+STU-2023-0417,1st Year,Mechanical Engineering,Library,4,2026-01-23 16:38:15,Good service and clean environment.
+STU-2025-0312,4th Year,Psychology,Computer Labs,4,2026-01-25 19:43:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2024-0076,2nd Year,Business Administration,Student Union,3,2026-01-26 23:09:15,"Services are standard, nothing exceptional."
+STU-2024-0335,2nd Year,Biology,Cafeteria,3,2026-01-27 10:24:15,"It's fine, but could be updated."
+STU-2023-0403,Postgraduate,Biology,Computer Labs,3,2026-01-27 22:08:15,"Decent, but there is definitely room for improvement."
+STU-2025-0427,1st Year,Biology,Cafeteria,3,2026-01-28 15:04:15,"It's fine, but could be updated."
+STU-2025-0260,Postgraduate,Computer Science,Cafeteria,5,2026-01-29 00:17:15,Absolutely love using this facility. Highly recommended.
+STU-2023-0301,3rd Year,Computer Science,Cafeteria,5,2026-01-29 04:35:15,"Exceeded my expectations, keep it up."
+STU-2025-0263,2nd Year,Business Administration,Computer Labs,4,2026-01-29 08:14:15,Satisfied with the available resources.
+STU-2025-0365,2nd Year,Mechanical Engineering,Health Center,4,2026-01-29 13:14:15,"Great place, no major complaints."
+STU-2025-0481,Postgraduate,Art & Design,Health Center,3,2026-01-29 23:11:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2024-0348,1st Year,Mechanical Engineering,Sports Center,1,2026-01-29 23:20:15,Very disappointed. A waste of campus fees.
+STU-2024-0274,1st Year,Biology,Health Center,3,2026-01-30 00:16:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2024-0451,1st Year,Business Administration,Health Center,5,2026-01-30 06:33:15,Absolutely love using this facility. Highly recommended.
+STU-2024-0054,1st Year,Business Administration,Sports Center,4,2026-02-01 10:20:15,"Great place, no major complaints."
+STU-2023-0033,4th Year,Psychology,Student Union,3,2026-02-01 13:37:15,"Services are standard, nothing exceptional."
+STU-2023-0435,1st Year,Computer Science,Cafeteria,1,2026-02-02 00:10:15,Terrible service. Needs immediate attention from the admin.
+STU-2025-0261,3rd Year,Mechanical Engineering,Cafeteria,3,2026-02-02 04:29:15,"Decent, but there is definitely room for improvement."
+STU-2025-0498,4th Year,Business Administration,Sports Center,5,2026-02-04 01:14:15,Excellent facilities and helpful staff!
+STU-2025-0050,1st Year,Business Administration,Computer Labs,5,2026-02-05 08:14:15,"Exceeded my expectations, keep it up."
+STU-2025-0484,1st Year,Mechanical Engineering,Student Union,3,2026-02-05 11:58:15,"It's fine, but could be updated."
+STU-2025-0491,2nd Year,Art & Design,Cafeteria,2,2026-02-06 04:28:15,Needs improvement. The service is too slow.
+STU-2024-0326,4th Year,Computer Science,Library,4,2026-02-06 12:28:15,"Great place, no major complaints."
+STU-2024-0384,Postgraduate,Art & Design,Library,3,2026-02-06 13:44:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2023-0126,2nd Year,Biology,Student Union,3,2026-02-06 13:47:15,"Services are standard, nothing exceptional."
+STU-2023-0324,1st Year,Art & Design,Library,5,2026-02-07 17:20:15,"Exceeded my expectations, keep it up."
+STU-2025-0166,2nd Year,Psychology,Student Union,5,2026-02-07 23:19:15,"Modern, clean, and extremely useful for my studies."
+STU-2024-0459,4th Year,Art & Design,Student Union,5,2026-02-08 04:23:15,"Modern, clean, and extremely useful for my studies."
+STU-2023-0360,3rd Year,Computer Science,Student Union,2,2026-02-08 14:34:15,Equipment is often broken or outdated.
+STU-2025-0184,4th Year,Biology,Student Union,4,2026-02-09 21:34:15,Staff is friendly and the equipment is in good condition.
+STU-2023-0320,3rd Year,Biology,Computer Labs,4,2026-02-09 21:36:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2023-0265,3rd Year,Business Administration,Health Center,2,2026-02-10 06:46:15,Needs improvement. The service is too slow.
+STU-2024-0208,4th Year,Business Administration,Student Union,4,2026-02-10 18:19:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2023-0472,Postgraduate,Computer Science,Student Union,5,2026-02-11 06:10:15,"Modern, clean, and extremely useful for my studies."
+STU-2023-0215,2nd Year,Biology,Health Center,4,2026-02-12 16:16:15,Satisfied with the available resources.
+STU-2024-0372,4th Year,Biology,Cafeteria,3,2026-02-12 17:58:15,"It's fine, but could be updated."
+STU-2023-0354,3rd Year,Mechanical Engineering,Sports Center,4,2026-02-13 00:31:15,Staff is friendly and the equipment is in good condition.
+STU-2023-0396,1st Year,Art & Design,Sports Center,5,2026-02-13 10:35:15,"Modern, clean, and extremely useful for my studies."
+STU-2024-0438,4th Year,Psychology,Library,4,2026-02-14 17:49:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2025-0078,Postgraduate,Art & Design,Library,3,2026-02-15 17:22:15,"Services are standard, nothing exceptional."
+STU-2023-0589,Postgraduate,Biology,Sports Center,5,2026-02-15 17:27:15,Absolutely love using this facility. Highly recommended.
+STU-2025-0394,3rd Year,Art & Design,Health Center,4,2026-02-16 08:32:15,Good service and clean environment.
+STU-2024-0577,4th Year,Psychology,Student Union,4,2026-02-17 22:28:15,Staff is friendly and the equipment is in good condition.
+STU-2025-0533,Postgraduate,Art & Design,Health Center,4,2026-02-18 10:13:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2025-0111,4th Year,Psychology,Library,4,2026-02-18 11:47:15,"Great place, no major complaints."
+STU-2025-0508,2nd Year,Psychology,Library,3,2026-02-19 08:54:15,"Services are standard, nothing exceptional."
+STU-2023-0226,3rd Year,Business Administration,Library,5,2026-02-20 01:14:15,"Modern, clean, and extremely useful for my studies."
+STU-2024-0452,3rd Year,Mechanical Engineering,Cafeteria,3,2026-02-20 08:58:15,"Okay, but needs better maintenance."
+STU-2023-0128,Postgraduate,Biology,Sports Center,5,2026-02-21 16:00:15,"Modern, clean, and extremely useful for my studies."
+STU-2023-0268,Postgraduate,Art & Design,Library,3,2026-02-21 22:53:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2025-0113,1st Year,Mechanical Engineering,Student Union,4,2026-02-22 20:38:15,"Great place, no major complaints."
+STU-2025-0483,1st Year,Mechanical Engineering,Cafeteria,2,2026-02-22 22:44:15,Cleanliness could be much better.
+STU-2024-0137,3rd Year,Art & Design,Computer Labs,3,2026-02-23 00:04:15,"Okay, but needs better maintenance."
+STU-2024-0178,4th Year,Art & Design,Student Union,3,2026-02-23 01:44:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2024-0062,Postgraduate,Biology,Health Center,3,2026-02-23 03:10:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2024-0275,1st Year,Business Administration,Health Center,1,2026-02-23 08:43:15,Unfriendly staff and horrible facilities.
+STU-2024-0191,3rd Year,Mechanical Engineering,Student Union,2,2026-02-23 08:46:15,Understaffed and crowded. Not a great experience.
+STU-2023-0237,1st Year,Mechanical Engineering,Library,4,2026-02-23 15:18:15,Satisfied with the available resources.
+STU-2025-0537,4th Year,Psychology,Cafeteria,1,2026-02-24 06:55:15,Terrible service. Needs immediate attention from the admin.
+STU-2023-0229,1st Year,Business Administration,Health Center,3,2026-02-25 08:12:15,"Services are standard, nothing exceptional."
+STU-2025-0474,Postgraduate,Mechanical Engineering,Library,5,2026-02-25 17:37:15,"Exceeded my expectations, keep it up."
+STU-2024-0342,1st Year,Mechanical Engineering,Library,3,2026-02-26 06:02:15,"It's fine, but could be updated."
+STU-2024-0546,1st Year,Art & Design,Health Center,3,2026-02-27 03:09:15,"It's fine, but could be updated."
+STU-2025-0242,1st Year,Mechanical Engineering,Sports Center,4,2026-02-27 03:10:15,"Great place, no major complaints."
+STU-2025-0338,4th Year,Business Administration,Library,5,2026-02-27 03:41:15,Absolutely love using this facility. Highly recommended.
+STU-2024-0259,Postgraduate,Business Administration,Library,4,2026-02-27 05:44:15,"Great place, no major complaints."
+STU-2025-0507,2nd Year,Business Administration,Health Center,1,2026-02-27 20:40:15,Completely unusable. Frustrated with the lack of resources.
+STU-2023-0079,1st Year,Business Administration,Student Union,3,2026-02-28 22:48:15,"Services are standard, nothing exceptional."
+STU-2024-0527,3rd Year,Mechanical Engineering,Library,4,2026-03-01 21:20:15,Staff is friendly and the equipment is in good condition.
+STU-2025-0388,1st Year,Art & Design,Library,5,2026-03-03 09:09:15,Absolutely love using this facility. Highly recommended.
+STU-2023-0183,4th Year,Art & Design,Library,4,2026-03-03 15:22:15,Satisfied with the available resources.
+STU-2024-0322,4th Year,Art & Design,Health Center,4,2026-03-03 18:13:15,Satisfied with the available resources.
+STU-2024-0493,3rd Year,Psychology,Student Union,5,2026-03-03 20:40:15,"Modern, clean, and extremely useful for my studies."
+STU-2025-0136,2nd Year,Mechanical Engineering,Student Union,4,2026-03-03 21:09:15,Good service and clean environment.
+STU-2024-0329,4th Year,Computer Science,Sports Center,5,2026-03-04 06:42:15,"Exceeded my expectations, keep it up."
+STU-2025-0575,1st Year,Art & Design,Health Center,2,2026-03-04 10:48:15,Needs improvement. The service is too slow.
+STU-2023-0437,1st Year,Business Administration,Library,2,2026-03-04 13:37:15,Dissatisfied with how this facility is managed.
+STU-2024-0434,Postgraduate,Art & Design,Computer Labs,3,2026-03-04 16:18:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2023-0364,Postgraduate,Mechanical Engineering,Sports Center,4,2026-03-04 20:18:15,Staff is friendly and the equipment is in good condition.
+STU-2025-0031,4th Year,Mechanical Engineering,Student Union,2,2026-03-04 20:22:15,Needs improvement. The service is too slow.
+STU-2025-0192,1st Year,Business Administration,Computer Labs,2,2026-03-05 02:29:15,Needs improvement. The service is too slow.
+STU-2025-0359,Postgraduate,Mechanical Engineering,Student Union,3,2026-03-06 10:04:15,"It's fine, but could be updated."
+STU-2024-0318,3rd Year,Business Administration,Computer Labs,5,2026-03-06 16:18:15,"Modern, clean, and extremely useful for my studies."
+STU-2025-0207,4th Year,Mechanical Engineering,Computer Labs,3,2026-03-08 18:50:15,"It's fine, but could be updated."
+STU-2023-0106,1st Year,Psychology,Student Union,4,2026-03-08 21:29:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2025-0100,4th Year,Computer Science,Library,4,2026-03-09 03:55:15,Satisfied with the available resources.
+STU-2023-0535,1st Year,Art & Design,Cafeteria,3,2026-03-09 04:22:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2023-0468,4th Year,Computer Science,Sports Center,5,2026-03-10 04:24:15,Absolutely love using this facility. Highly recommended.
+STU-2024-0269,2nd Year,Psychology,Computer Labs,5,2026-03-10 12:13:15,Excellent facilities and helpful staff!
+STU-2023-0028,Postgraduate,Biology,Student Union,3,2026-03-11 01:39:15,"Decent, but there is definitely room for improvement."
+STU-2023-0160,4th Year,Biology,Library,5,2026-03-12 03:16:15,Absolutely love using this facility. Highly recommended.
+STU-2023-0279,Postgraduate,Mechanical Engineering,Student Union,4,2026-03-12 04:08:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2023-0440,3rd Year,Psychology,Student Union,5,2026-03-13 13:32:15,Absolutely love using this facility. Highly recommended.
+STU-2025-0273,2nd Year,Art & Design,Health Center,3,2026-03-14 00:02:15,"Okay, but needs better maintenance."
+STU-2024-0162,4th Year,Art & Design,Library,2,2026-03-14 00:54:15,Needs improvement. The service is too slow.
+STU-2025-0145,Postgraduate,Business Administration,Cafeteria,2,2026-03-14 22:14:15,Understaffed and crowded. Not a great experience.
+STU-2024-0121,3rd Year,Biology,Health Center,3,2026-03-16 03:42:15,"Services are standard, nothing exceptional."
+STU-2024-0203,2nd Year,Mechanical Engineering,Sports Center,5,2026-03-16 18:41:15,"Exceeded my expectations, keep it up."
+STU-2024-0390,3rd Year,Biology,Computer Labs,3,2026-03-16 23:24:15,"Decent, but there is definitely room for improvement."
+STU-2023-0442,4th Year,Art & Design,Sports Center,4,2026-03-17 00:25:15,"Great place, no major complaints."
+STU-2025-0598,4th Year,Business Administration,Library,3,2026-03-17 19:31:15,"Okay, but needs better maintenance."
+STU-2024-0131,3rd Year,Art & Design,Health Center,5,2026-03-18 05:29:15,Always a great experience here.
+STU-2024-0591,4th Year,Psychology,Sports Center,5,2026-03-18 05:33:15,"Exceeded my expectations, keep it up."
+STU-2024-0124,3rd Year,Biology,Computer Labs,5,2026-03-18 16:55:15,Always a great experience here.
+STU-2023-0368,4th Year,Computer Science,Sports Center,4,2026-03-19 05:07:15,Satisfied with the available resources.
+STU-2025-0488,1st Year,Art & Design,Library,4,2026-03-19 07:55:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2023-0377,4th Year,Biology,Health Center,4,2026-03-22 05:59:15,Good service and clean environment.
+STU-2023-0347,3rd Year,Business Administration,Cafeteria,3,2026-03-22 08:06:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2024-0255,Postgraduate,Psychology,Student Union,5,2026-03-22 12:32:15,"Modern, clean, and extremely useful for my studies."
+STU-2025-0521,4th Year,Business Administration,Cafeteria,1,2026-03-22 19:11:15,Unfriendly staff and horrible facilities.
+STU-2023-0013,Postgraduate,Art & Design,Sports Center,3,2026-03-24 01:23:15,"Services are standard, nothing exceptional."
+STU-2024-0321,2nd Year,Psychology,Computer Labs,5,2026-03-24 06:08:15,Absolutely love using this facility. Highly recommended.
+STU-2025-0504,Postgraduate,Computer Science,Student Union,5,2026-03-24 16:22:15,"Modern, clean, and extremely useful for my studies."
+STU-2023-0182,2nd Year,Psychology,Computer Labs,4,2026-03-25 06:20:15,Satisfied with the available resources.
+STU-2023-0036,3rd Year,Computer Science,Library,4,2026-03-26 04:37:15,Good service and clean environment.
+STU-2025-0511,3rd Year,Business Administration,Cafeteria,1,2026-03-26 06:46:15,Completely unusable. Frustrated with the lack of resources.
+STU-2023-0123,3rd Year,Psychology,Sports Center,5,2026-03-27 21:19:15,Excellent facilities and helpful staff!
+STU-2025-0219,3rd Year,Computer Science,Computer Labs,4,2026-03-28 05:28:15,Staff is friendly and the equipment is in good condition.
+STU-2025-0593,1st Year,Art & Design,Library,5,2026-03-28 08:28:15,Always a great experience here.
+STU-2023-0202,Postgraduate,Computer Science,Health Center,4,2026-03-28 23:28:15,Satisfied with the available resources.
+STU-2025-0122,2nd Year,Psychology,Cafeteria,5,2026-03-29 12:23:15,"Exceeded my expectations, keep it up."
+STU-2024-0056,3rd Year,Art & Design,Sports Center,4,2026-03-29 15:51:15,"Great place, no major complaints."
+STU-2025-0295,2nd Year,Art & Design,Computer Labs,4,2026-03-30 03:18:15,Good service and clean environment.
+STU-2024-0358,1st Year,Computer Science,Library,4,2026-03-30 12:00:15,"Great place, no major complaints."
+STU-2023-0551,4th Year,Biology,Health Center,5,2026-03-30 22:20:15,Always a great experience here.
+STU-2023-0286,Postgraduate,Art & Design,Student Union,5,2026-03-31 22:32:15,"Modern, clean, and extremely useful for my studies."
+STU-2023-0217,4th Year,Biology,Computer Labs,1,2026-04-01 06:42:15,Completely unusable. Frustrated with the lack of resources.
+STU-2023-0117,Postgraduate,Psychology,Student Union,2,2026-04-03 00:06:15,Cleanliness could be much better.
+STU-2023-0262,2nd Year,Art & Design,Sports Center,5,2026-04-03 02:36:15,Always a great experience here.
+STU-2024-0361,3rd Year,Business Administration,Student Union,4,2026-04-04 03:49:15,Staff is friendly and the equipment is in good condition.
+STU-2024-0070,3rd Year,Mechanical Engineering,Health Center,3,2026-04-04 04:07:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2023-0057,3rd Year,Computer Science,Health Center,3,2026-04-04 06:10:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2023-0512,1st Year,Business Administration,Sports Center,4,2026-04-04 08:00:15,Satisfied with the available resources.
+STU-2023-0600,1st Year,Art & Design,Sports Center,2,2026-04-04 09:20:15,Understaffed and crowded. Not a great experience.
+STU-2025-0555,Postgraduate,Business Administration,Student Union,5,2026-04-04 15:28:15,"Modern, clean, and extremely useful for my studies."
+STU-2024-0441,2nd Year,Psychology,Cafeteria,3,2026-04-06 20:07:15,"It's fine, but could be updated."
+STU-2023-0241,3rd Year,Psychology,Health Center,4,2026-04-07 02:16:15,Staff is friendly and the equipment is in good condition.
+STU-2025-0277,Postgraduate,Mechanical Engineering,Cafeteria,1,2026-04-08 20:07:15,Completely unusable. Frustrated with the lack of resources.
+STU-2024-0234,3rd Year,Psychology,Library,4,2026-04-08 23:52:15,Satisfied with the available resources.
+STU-2024-0134,3rd Year,Business Administration,Student Union,2,2026-04-09 02:03:15,Equipment is often broken or outdated.
+STU-2025-0077,2nd Year,Psychology,Cafeteria,5,2026-04-10 13:25:15,"Modern, clean, and extremely useful for my studies."
+STU-2025-0147,3rd Year,Computer Science,Student Union,1,2026-04-11 15:56:15,Extremely dirty and outdated. Avoid if possible.
+STU-2025-0367,1st Year,Biology,Library,5,2026-04-11 17:50:15,Absolutely love using this facility. Highly recommended.
+STU-2024-0151,4th Year,Computer Science,Library,4,2026-04-12 16:51:15,Staff is friendly and the equipment is in good condition.
+STU-2023-0014,3rd Year,Mechanical Engineering,Cafeteria,3,2026-04-12 21:14:15,"It's fine, but could be updated."
+STU-2024-0573,Postgraduate,Computer Science,Library,3,2026-04-13 05:27:15,"Decent, but there is definitely room for improvement."
+STU-2024-0032,Postgraduate,Computer Science,Library,5,2026-04-13 12:32:15,"Exceeded my expectations, keep it up."
+STU-2024-0080,4th Year,Business Administration,Library,4,2026-04-13 13:49:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2025-0020,2nd Year,Mechanical Engineering,Sports Center,5,2026-04-14 05:25:15,Excellent facilities and helpful staff!
+STU-2025-0571,3rd Year,Psychology,Library,4,2026-04-14 11:45:15,Good service and clean environment.
+STU-2023-0204,1st Year,Business Administration,Library,4,2026-04-14 12:23:15,"Great place, no major complaints."
+STU-2023-0557,1st Year,Art & Design,Sports Center,3,2026-04-14 13:49:15,"Services are standard, nothing exceptional."
+STU-2023-0423,2nd Year,Computer Science,Student Union,1,2026-04-15 00:07:15,Terrible service. Needs immediate attention from the admin.
+STU-2025-0471,1st Year,Computer Science,Health Center,3,2026-04-15 02:15:15,"It's fine, but could be updated."
+STU-2023-0323,2nd Year,Art & Design,Computer Labs,4,2026-04-15 08:30:15,"Great place, no major complaints."
+STU-2023-0302,1st Year,Business Administration,Student Union,4,2026-04-16 02:01:15,Staff is friendly and the equipment is in good condition.
+STU-2023-0283,3rd Year,Business Administration,Student Union,5,2026-04-16 04:58:15,"Exceeded my expectations, keep it up."
+STU-2023-0042,2nd Year,Business Administration,Sports Center,3,2026-04-16 10:46:15,"It's fine, but could be updated."
+STU-2023-0581,2nd Year,Art & Design,Student Union,4,2026-04-16 22:07:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2024-0075,3rd Year,Psychology,Student Union,4,2026-04-17 08:24:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2024-0462,2nd Year,Psychology,Cafeteria,3,2026-04-17 14:48:15,"It's fine, but could be updated."
+STU-2023-0517,1st Year,Psychology,Student Union,3,2026-04-17 20:57:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2025-0352,2nd Year,Biology,Computer Labs,3,2026-04-18 13:13:15,"Services are standard, nothing exceptional."
+STU-2024-0095,Postgraduate,Biology,Sports Center,4,2026-04-18 22:49:15,Staff is friendly and the equipment is in good condition.
+STU-2023-0240,3rd Year,Biology,Computer Labs,4,2026-04-19 17:06:15,Good service and clean environment.
+STU-2025-0245,3rd Year,Computer Science,Sports Center,3,2026-04-19 20:35:15,"Okay, but needs better maintenance."
+STU-2025-0594,4th Year,Biology,Cafeteria,5,2026-04-19 21:01:15,Always a great experience here.
+STU-2024-0017,4th Year,Biology,Student Union,4,2026-04-20 13:10:15,Good service and clean environment.
+STU-2023-0576,1st Year,Computer Science,Cafeteria,4,2026-04-22 15:03:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2023-0067,2nd Year,Art & Design,Computer Labs,4,2026-04-22 20:25:15,Good service and clean environment.
+STU-2023-0501,4th Year,Mechanical Engineering,Health Center,3,2026-04-23 18:10:15,"Okay, but needs better maintenance."
+STU-2024-0068,2nd Year,Psychology,Health Center,3,2026-04-24 07:47:15,"Services are standard, nothing exceptional."
+STU-2023-0169,Postgraduate,Computer Science,Computer Labs,5,2026-04-24 23:09:15,Excellent facilities and helpful staff!
+STU-2024-0569,2nd Year,Biology,Computer Labs,4,2026-04-25 08:27:15,Good service and clean environment.
+STU-2025-0247,Postgraduate,Art & Design,Computer Labs,4,2026-04-25 14:19:15,Good service and clean environment.
+STU-2025-0293,4th Year,Biology,Health Center,3,2026-04-25 15:30:15,"It's fine, but could be updated."
+STU-2024-0319,2nd Year,Business Administration,Sports Center,4,2026-04-25 20:14:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2023-0156,1st Year,Business Administration,Cafeteria,5,2026-04-26 18:31:15,Always a great experience here.
+STU-2024-0190,Postgraduate,Biology,Student Union,4,2026-04-27 09:07:15,"Great place, no major complaints."
+STU-2024-0415,4th Year,Biology,Sports Center,2,2026-04-27 17:50:15,Equipment is often broken or outdated.
+STU-2025-0478,4th Year,Computer Science,Student Union,2,2026-04-28 07:04:15,Needs improvement. The service is too slow.
+STU-2023-0405,3rd Year,Business Administration,Cafeteria,2,2026-04-29 01:50:15,Dissatisfied with how this facility is managed.
+STU-2023-0529,1st Year,Psychology,Computer Labs,4,2026-04-29 09:55:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2024-0490,1st Year,Psychology,Library,3,2026-04-29 19:21:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2024-0218,4th Year,Computer Science,Computer Labs,4,2026-04-30 01:38:15,Good service and clean environment.
+STU-2025-0554,1st Year,Business Administration,Computer Labs,4,2026-04-30 10:12:15,Staff is friendly and the equipment is in good condition.
+STU-2023-0288,4th Year,Business Administration,Sports Center,3,2026-04-30 12:43:15,"Okay, but needs better maintenance."
+STU-2024-0172,Postgraduate,Business Administration,Library,5,2026-04-30 20:18:15,"Modern, clean, and extremely useful for my studies."
+STU-2024-0074,Postgraduate,Art & Design,Library,5,2026-05-02 00:57:15,Excellent facilities and helpful staff!
+STU-2024-0112,1st Year,Computer Science,Cafeteria,5,2026-05-02 06:28:15,Absolutely love using this facility. Highly recommended.
+STU-2024-0460,Postgraduate,Psychology,Library,5,2026-05-03 09:15:15,"Exceeded my expectations, keep it up."
+STU-2025-0266,4th Year,Business Administration,Health Center,4,2026-05-04 06:41:15,Good service and clean environment.
+STU-2024-0444,1st Year,Psychology,Computer Labs,4,2026-05-06 19:37:15,Good service and clean environment.
+STU-2024-0595,2nd Year,Business Administration,Student Union,3,2026-05-09 12:21:15,"Okay, but needs better maintenance."
+STU-2025-0246,Postgraduate,Computer Science,Computer Labs,4,2026-05-11 06:36:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2023-0109,1st Year,Computer Science,Cafeteria,4,2026-05-12 12:19:15,"Great place, no major complaints."
+STU-2025-0565,2nd Year,Computer Science,Cafeteria,5,2026-05-12 14:16:15,Always a great experience here.
+STU-2025-0164,Postgraduate,Biology,Health Center,3,2026-05-13 04:45:15,"Services are standard, nothing exceptional."
+STU-2025-0180,3rd Year,Computer Science,Cafeteria,2,2026-05-13 13:27:15,Equipment is often broken or outdated.
+STU-2023-0541,4th Year,Business Administration,Computer Labs,5,2026-05-15 04:12:15,Absolutely love using this facility. Highly recommended.
+STU-2023-0448,4th Year,Computer Science,Library,2,2026-05-15 19:28:15,Dissatisfied with how this facility is managed.
+STU-2023-0291,2nd Year,Psychology,Cafeteria,2,2026-05-17 23:53:15,Dissatisfied with how this facility is managed.
+STU-2023-0023,4th Year,Biology,Cafeteria,2,2026-05-18 01:40:15,Dissatisfied with how this facility is managed.
+STU-2023-0010,3rd Year,Art & Design,Health Center,4,2026-05-19 08:37:15,"Great place, no major complaints."
+STU-2024-0149,1st Year,Biology,Computer Labs,4,2026-05-19 20:08:15,Good service and clean environment.
+STU-2024-0455,Postgraduate,Computer Science,Cafeteria,3,2026-05-20 20:07:15,"It's fine, but could be updated."
+STU-2025-0161,Postgraduate,Computer Science,Student Union,4,2026-05-21 14:13:15,"Great place, no major complaints."
+STU-2025-0370,2nd Year,Art & Design,Health Center,4,2026-05-22 06:32:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2025-0570,3rd Year,Psychology,Cafeteria,5,2026-05-22 07:42:15,Excellent facilities and helpful staff!
+STU-2024-0408,4th Year,Computer Science,Health Center,3,2026-05-22 16:44:15,"Decent, but there is definitely room for improvement."
+STU-2025-0177,Postgraduate,Computer Science,Library,3,2026-05-23 14:10:15,"Decent, but there is definitely room for improvement."
+STU-2025-0578,1st Year,Biology,Library,5,2026-05-23 15:15:15,Always a great experience here.
+STU-2025-0519,2nd Year,Psychology,Library,4,2026-05-23 15:45:15,Good service and clean environment.
+STU-2024-0104,3rd Year,Biology,Student Union,3,2026-05-24 14:06:15,"Decent, but there is definitely room for improvement."
+STU-2025-0267,4th Year,Mechanical Engineering,Computer Labs,4,2026-05-25 00:36:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2023-0328,1st Year,Biology,Cafeteria,2,2026-05-25 04:43:15,Understaffed and crowded. Not a great experience.
+STU-2023-0135,2nd Year,Computer Science,Computer Labs,5,2026-05-25 09:42:15,"Modern, clean, and extremely useful for my studies."
+STU-2025-0526,2nd Year,Business Administration,Sports Center,5,2026-05-25 21:23:15,Excellent facilities and helpful staff!
+STU-2024-0058,4th Year,Computer Science,Health Center,5,2026-05-26 23:09:15,Excellent facilities and helpful staff!
+STU-2024-0552,Postgraduate,Art & Design,Cafeteria,2,2026-05-27 10:45:15,Understaffed and crowded. Not a great experience.
+STU-2024-0510,Postgraduate,Mechanical Engineering,Library,5,2026-05-28 11:42:15,"Exceeded my expectations, keep it up."
+STU-2023-0007,4th Year,Computer Science,Computer Labs,3,2026-05-29 08:23:15,"Okay, but needs better maintenance."
+STU-2023-0065,4th Year,Biology,Library,4,2026-05-30 06:39:15,Staff is friendly and the equipment is in good condition.
+STU-2023-0026,Postgraduate,Mechanical Engineering,Library,3,2026-05-30 13:41:15,"Decent, but there is definitely room for improvement."
+STU-2023-0175,Postgraduate,Art & Design,Student Union,2,2026-05-31 12:32:15,Dissatisfied with how this facility is managed.
+STU-2023-0404,4th Year,Psychology,Library,4,2026-06-03 07:31:15,"Great place, no major complaints."
+STU-2023-0216,3rd Year,Computer Science,Library,4,2026-06-04 07:56:15,Good service and clean environment.
+STU-2025-0011,2nd Year,Mechanical Engineering,Student Union,3,2026-06-04 11:02:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2025-0249,1st Year,Psychology,Health Center,3,2026-06-04 21:57:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2023-0299,3rd Year,Psychology,Cafeteria,4,2026-06-05 12:08:15,Staff is friendly and the equipment is in good condition.
+STU-2023-0222,1st Year,Business Administration,Computer Labs,4,2026-06-05 18:20:15,Staff is friendly and the equipment is in good condition.
+STU-2025-0188,Postgraduate,Mechanical Engineering,Sports Center,4,2026-06-06 16:42:15,Good service and clean environment.
+STU-2023-0154,3rd Year,Computer Science,Health Center,3,2026-06-06 23:30:15,"Services are standard, nothing exceptional."
+STU-2025-0108,2nd Year,Psychology,Library,4,2026-06-07 17:25:15,Satisfied with the available resources.
+STU-2025-0225,4th Year,Biology,Student Union,3,2026-06-07 18:45:15,"Okay, but needs better maintenance."
+STU-2023-0393,3rd Year,Business Administration,Library,4,2026-06-08 17:30:15,Staff is friendly and the equipment is in good condition.
+STU-2025-0003,Postgraduate,Computer Science,Computer Labs,3,2026-06-09 11:01:15,"Services are standard, nothing exceptional."
+STU-2025-0127,4th Year,Psychology,Health Center,4,2026-06-09 16:58:15,Good service and clean environment.
+STU-2025-0088,2nd Year,Psychology,Cafeteria,3,2026-06-09 21:06:15,"It's fine, but could be updated."
+STU-2024-0496,3rd Year,Business Administration,Sports Center,4,2026-06-09 21:39:15,"Very useful, though it gets a bit crowded during peak hours."
+STU-2024-0349,3rd Year,Psychology,Sports Center,4,2026-06-10 07:35:15,Satisfied with the available resources.
+STU-2024-0538,4th Year,Business Administration,Library,5,2026-06-10 12:33:15,"Modern, clean, and extremely useful for my studies."
+STU-2025-0463,4th Year,Art & Design,Library,4,2026-06-10 18:05:15,Staff is friendly and the equipment is in good condition.
+STU-2023-0189,3rd Year,Mechanical Engineering,Cafeteria,3,2026-06-11 14:38:15,"Services are standard, nothing exceptional."
+STU-2024-0171,1st Year,Biology,Computer Labs,3,2026-06-13 03:41:15,"Decent, but there is definitely room for improvement."
+STU-2025-0500,3rd Year,Biology,Sports Center,5,2026-06-13 05:38:15,Absolutely love using this facility. Highly recommended.
+STU-2025-0199,4th Year,Business Administration,Sports Center,5,2026-06-13 08:22:15,"Exceeded my expectations, keep it up."
+STU-2024-0053,3rd Year,Business Administration,Cafeteria,2,2026-06-13 18:52:15,Understaffed and crowded. Not a great experience.
+STU-2023-0588,3rd Year,Psychology,Student Union,3,2026-06-13 22:11:15,"It's fine, but could be updated."
+STU-2025-0516,Postgraduate,Computer Science,Computer Labs,5,2026-06-14 16:08:15,Excellent facilities and helpful staff!
+STU-2023-0086,Postgraduate,Computer Science,Sports Center,4,2026-06-14 23:31:15,"Great place, no major complaints."
+STU-2025-0339,4th Year,Psychology,Cafeteria,3,2026-06-15 00:32:15,"It's fine, but could be updated."
+STU-2024-0568,1st Year,Business Administration,Cafeteria,4,2026-06-15 22:48:15,Satisfied with the available resources.
+STU-2023-0115,3rd Year,Psychology,Health Center,3,2026-06-16 01:19:15,"It's fine, but could be updated."
+STU-2025-0270,2nd Year,Biology,Cafeteria,3,2026-06-16 04:00:15,"Services are standard, nothing exceptional."
+STU-2023-0518,1st Year,Business Administration,Student Union,4,2026-06-16 04:44:15,"Great place, no major complaints."
+STU-2024-0559,2nd Year,Biology,Health Center,3,2026-06-16 14:26:15,"Services are standard, nothing exceptional."
+STU-2024-0090,4th Year,Mechanical Engineering,Student Union,4,2026-06-19 00:48:15,Good service and clean environment.
+STU-2023-0027,3rd Year,Computer Science,Computer Labs,3,2026-06-19 03:40:15,"It's fine, but could be updated."
+STU-2025-0024,2nd Year,Art & Design,Sports Center,4,2026-06-20 08:50:15,Staff is friendly and the equipment is in good condition.
+STU-2023-0307,Postgraduate,Business Administration,Computer Labs,4,2026-06-20 22:42:15,Satisfied with the available resources.
+STU-2025-0037,1st Year,Mechanical Engineering,Library,4,2026-06-21 19:52:15,Good service and clean environment.
+STU-2024-0398,2nd Year,Psychology,Cafeteria,3,2026-06-22 16:31:15,"It's fine, but could be updated."
+STU-2023-0357,Postgraduate,Computer Science,Computer Labs,5,2026-06-23 08:52:15,Absolutely love using this facility. Highly recommended.
+STU-2025-0179,1st Year,Business Administration,Student Union,2,2026-06-24 10:04:15,Cleanliness could be much better.
+STU-2025-0142,3rd Year,Art & Design,Health Center,4,2026-06-24 17:07:15,Good service and clean environment.
+STU-2023-0016,1st Year,Mechanical Engineering,Health Center,2,2026-06-25 02:05:15,Needs improvement. The service is too slow.
+STU-2024-0292,Postgraduate,Art & Design,Cafeteria,4,2026-06-25 08:22:15,Good service and clean environment.
+STU-2023-0475,2nd Year,Computer Science,Student Union,2,2026-06-26 01:39:15,Equipment is often broken or outdated.
+STU-2024-0300,4th Year,Psychology,Student Union,3,2026-06-26 10:22:15,"It's fine, but could be updated."
+STU-2025-0530,4th Year,Business Administration,Computer Labs,1,2026-06-27 12:24:15,Completely unusable. Frustrated with the lack of resources.
+STU-2023-0579,1st Year,Business Administration,Computer Labs,3,2026-06-27 22:05:15,"Decent, but there is definitely room for improvement."
+STU-2025-0140,4th Year,Business Administration,Library,4,2026-06-28 11:30:15,"Great place, no major complaints."
+STU-2024-0336,4th Year,Art & Design,Cafeteria,4,2026-06-29 11:32:15,"Great place, no major complaints."
+STU-2023-0185,3rd Year,Mechanical Engineering,Computer Labs,4,2026-06-29 23:32:15,Staff is friendly and the equipment is in good condition.
+STU-2025-0355,4th Year,Biology,Student Union,4,2026-07-01 02:01:15,Good service and clean environment.
+STU-2023-0276,2nd Year,Biology,Sports Center,5,2026-07-02 20:35:15,Excellent facilities and helpful staff!
+STU-2023-0085,Postgraduate,Art & Design,Health Center,2,2026-07-02 22:21:15,Dissatisfied with how this facility is managed.
+STU-2025-0316,1st Year,Art & Design,Student Union,5,2026-07-03 08:12:15,"Exceeded my expectations, keep it up."
+STU-2023-0034,4th Year,Business Administration,Student Union,3,2026-07-03 12:17:15,"It's fine, but could be updated."
+STU-2024-0446,2nd Year,Mechanical Engineering,Cafeteria,3,2026-07-04 00:25:15,"It's fine, but could be updated."
+STU-2025-0327,3rd Year,Biology,Sports Center,1,2026-07-04 09:54:15,Completely unusable. Frustrated with the lack of resources.
+STU-2024-0110,4th Year,Computer Science,Student Union,4,2026-07-05 00:44:15,"Great place, no major complaints."
+STU-2023-0366,4th Year,Biology,Student Union,3,2026-07-06 18:40:15,"Okay, but needs better maintenance."
+STU-2024-0383,Postgraduate,Biology,Cafeteria,2,2026-07-06 21:45:15,Dissatisfied with how this facility is managed.
+STU-2023-0561,Postgraduate,Psychology,Cafeteria,5,2026-07-07 11:08:15,Absolutely love using this facility. Highly recommended.
+STU-2025-0047,3rd Year,Mechanical Engineering,Health Center,3,2026-07-08 02:02:15,"Decent, but there is definitely room for improvement."
+STU-2025-0264,3rd Year,Biology,Computer Labs,4,2026-07-09 06:46:15,Staff is friendly and the equipment is in good condition.
+STU-2023-0119,1st Year,Art & Design,Computer Labs,5,2026-07-09 17:46:15,Always a great experience here.
+STU-2025-0375,4th Year,Psychology,Health Center,3,2026-07-10 02:58:15,"Average experience. Sometimes good, sometimes mediocre."
+STU-2024-0485,1st Year,Biology,Cafeteria,1,2026-07-10 04:52:15,Completely unusable. Frustrated with the lack of resources.
+STU-2023-0381,2nd Year,Art & Design,Computer Labs,4,2026-07-10 08:07:15,Staff is friendly and the equipment is in good condition.
+STU-2023-0334,3rd Year,Computer Science,Cafeteria,3,2026-07-11 01:26:15,"Decent, but there is definitely room for improvement."
+STU-2024-0093,Postgraduate,Mechanical Engineering,Health Center,3,2026-07-11 03:55:15,"Decent, but there is definitely room for improvement."
+STU-2023-0407,1st Year,Psychology,Computer Labs,3,2026-07-11 05:16:15,"Services are standard, nothing exceptional."
+S999,Senior,Computer Science,Library,5,2026-07-14 14:08:08,Great library facilities
